@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Aviator Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top">
+  <div class="logo">✈ AVIATOR</div>
+  <div class="wallet">KES <span id="balance">10000</span> <small>DEMO</small></div>
+</div>
+
+<div class="game">
+  <div id="multiplier">1.00x</div>
+  <div class="plane">✈</div>
+</div>
+
+<div class="controls">
+  <input type="number" id="bet" value="100" min="10">
+  <button onclick="start()">BET</button>
+  <button onclick="cashOut()">CASH OUT</button>
+</div>
+
+<div class="history" id="history"></div>
+
+<div class="demo">DEMO MODE</div>
+
+<script src="script.js"></script>
+</body>
+</html>
